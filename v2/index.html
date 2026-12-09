@@ -5,11 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blue Reef Developments</title>
 <meta name="description" content="Blue Reef Developments: a founder-led developer of high-end residences in Limassol, Cyprus. Flagship project: Sunrock Residences in Germasogeia.">
-<link rel="preload" href="img/night.webp" as="image">
+<link rel="canonical" href="https://bluereefcyprus.com/">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blue Reef Developments">
+<meta property="og:title" content="Blue Reef Developments: high-end residences in Limassol, Cyprus">
+<meta property="og:description" content="A founder-led developer of high-end residences in Limassol, Cyprus. Flagship project: Sunrock Residences.">
+<meta property="og:url" content="https://bluereefcyprus.com/">
+<meta property="og:image" content="https://bluereefcyprus.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sunrock Residences by Blue Reef Developments, terraced facade above the pool">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blue Reef Developments: high-end residences in Limassol, Cyprus">
+<meta name="twitter:description" content="A founder-led developer of high-end residences in Limassol, Cyprus. Flagship project: Sunrock Residences.">
+<meta name="twitter:image" content="https://bluereefcyprus.com/og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://bluereefcyprus.com/#org","name":"Blue Reef Developments","url":"https://bluereefcyprus.com/","logo":"https://bluereefcyprus.com/apple-touch-icon.png","image":"https://bluereefcyprus.com/og-image.jpg","description":"A founder-led developer of high-end residences in Limassol, Cyprus.","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"},"areaServed":"Cyprus"},
+{"@type":"WebSite","@id":"https://bluereefcyprus.com/#site","url":"https://bluereefcyprus.com/","name":"Blue Reef Developments","publisher":{"@id":"https://bluereefcyprus.com/#org"},"inLanguage":"en"}
+]}
+</script>
+<link rel="preload" href="img/night-1200.webp" as="image">
+<link rel="preload" href="fonts/PlayfairDisplay-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/AdelleSans-Light.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Adelle Sans';src:url('fonts/AdelleSans-Light.woff') format('woff');font-weight:300;font-display:swap}
-@font-face{font-family:'Adelle Sans';src:url('fonts/AdelleSans-Regular.woff') format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:'Playfair Display';src:url('fonts/PlayfairDisplay-VariableFont_wght.ttf') format('truetype');font-weight:400 900;font-display:swap}
+@font-face{font-family:'Adelle Sans';src:url('fonts/AdelleSans-Light.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Adelle Sans';src:url('fonts/AdelleSans-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('fonts/PlayfairDisplay-Variable.woff2') format('woff2');font-weight:400 900;font-display:swap}
 :root{
   --navy:#0d1b2a;--navy-mid:#1a2e42;--navy-deep:#08131e;
   --cream:#f8f4ee;--cream-dark:#ede8e0;--paper:#fbf8f3;
@@ -431,6 +458,22 @@ body.modal-open .modal .sheet{transform:none}
   .pill .ic[data-sec="location"]{display:none}
   .pill .logo{padding:0 12px;letter-spacing:.1em}
 }
+/* audit fixes 2026-12-09 */
+.cookie .no{background:transparent;color:var(--navy);border:1px solid rgba(13,27,42,.25);padding:0 18px;min-height:46px}
+.cookie button{min-height:46px}
+.sc:not(.ill)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(8,19,30,.72) 100%);pointer-events:none}
+.sc .lab{z-index:2;text-shadow:0 1px 10px rgba(8,19,30,.55)}
+.rcard::after{background:linear-gradient(180deg,rgba(8,19,30,.78) 0%,rgba(8,19,30,.35) 38%,transparent 60%,rgba(8,19,30,.35))}
+.rcard .t{text-shadow:0 1px 14px rgba(8,19,30,.6)}
+.foot-r a.ph,.foot-r a[href^="mailto:"],.menu .side a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:720px){
+  .cookie{gap:8px;padding:6px 6px 6px 16px;font-size:12px;bottom:12px;border-radius:24px}
+  .cookie span{flex:1}
+  .cookie .no{padding:0 12px;font-size:13px}
+  .cookie #cookieOk{padding:6px 14px 6px 6px;font-size:13px}
+  .cookie #cookieOk .circ{width:30px;height:30px}
+  .scatter .sc:last-of-type{grid-column:1/-1;aspect-ratio:16/10}
+}
 </style>
 
 </head>
@@ -470,11 +513,11 @@ body.modal-open .modal .sheet{transform:none}
 
 <nav class="pill" id="pill" aria-label="Sections">
   <a href="#top" class="logo" aria-label="Blue Reef, to top">Blue Reef</a>
-  <a href="#approach" class="ic" data-sec="approach"><span>Approach</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></a>
-  <a href="#developments" class="ic" data-sec="developments"><span>Developments</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13"/><path d="M13 10h3M13 14h3"/></svg></a>
-  <a href="#sunrock" class="ic" data-sec="sunrock"><span>Sunrock</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></a>
-  <a href="#location" class="ic" data-sec="location"><span>Location</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
-  <button class="burger" id="burger" aria-label="Menu"><i></i></button>
+  <a href="#approach" class="ic" data-sec="approach" aria-label="Approach"><span>Approach</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></a>
+  <a href="#developments" class="ic" data-sec="developments" aria-label="Developments"><span>Developments</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13"/><path d="M13 10h3M13 14h3"/></svg></a>
+  <a href="#sunrock" class="ic" data-sec="sunrock" aria-label="Sunrock"><span>Sunrock</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></a>
+  <a href="#location" class="ic" data-sec="location" aria-label="Location"><span>Location</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i></button>
 </nav>
 
 <div class="menu" id="menu">
@@ -493,8 +536,9 @@ body.modal-open .modal .sheet{transform:none}
   </div>
 </div>
 
-<div class="cookie" id="cookie">
-  <span>By continuing to use this website,<br>you agree to the use of cookies</span>
+<div class="cookie" id="cookie" role="region" aria-label="Cookie consent">
+  <span>We use cookies for analytics.</span>
+  <button id="cookieNo" class="no">Decline</button>
   <button id="cookieOk"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Accept</button>
 </div>
 
@@ -503,7 +547,7 @@ body.modal-open .modal .sheet{transform:none}
 <!-- HERO -->
 <section class="hero" id="hero">
   <div class="hero-bg" id="heroBg">
-    <video autoplay muted loop playsinline preload="auto" poster="img/night.webp"><source src="img/hero.mp4" type="video/mp4"></video>
+    <video autoplay muted loop playsinline preload="metadata" poster="img/night-1200.webp" aria-hidden="true"><source src="img/hero-720.mp4" type="video/mp4" media="(max-width:900px)"><source src="img/hero.mp4" type="video/mp4"></video>
   </div>
   <div class="hero-card rv">
     <div class="mk">Blue Reef</div>
@@ -566,8 +610,8 @@ body.modal-open .modal .sheet{transform:none}
         <path d="M0 504 H360"/>
       </svg>
       <div class="fcard"><div class="shape"><img src="img/coastal.webp" alt="" loading="lazy"></div><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20L20 4M8 20l12-12M4 14L14 4"/></svg></span><span><small>01 · Product first</small><b>Design and engineering lead every decision</b></span></div></div>
-      <div class="fcard"><div class="shape"><img src="img/sunset.webp" alt="" loading="lazy"></div><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20h18M5 20V10l7-5 7 5v10"/></svg></span><span><small>02 · Enduring vision</small><b>Homes that gain in quality and value</b></span></div></div>
-      <div class="fcard"><div class="shape"><img src="img/night.webp" alt="" loading="lazy"></div><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><small>03 · Integrity</small><b>Founders involved in every project</b></span></div></div>
+      <div class="fcard"><div class="shape"><img src="img/sunset-600.webp" alt="" loading="lazy"></div><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20h18M5 20V10l7-5 7 5v10"/></svg></span><span><small>02 · Enduring vision</small><b>Homes that gain in quality and value</b></span></div></div>
+      <div class="fcard"><div class="shape"><img src="img/night-1400.webp" srcset="img/night-800.webp 800w, img/night-1400.webp 1400w, img/night.webp 2000w" sizes="(max-width:720px) 50vw, (max-width:1024px) 33vw, 25vw" alt="" loading="lazy"></div><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><small>03 · Integrity</small><b>Founders involved in every project</b></span></div></div>
     </div>
     <div class="stats-row">
       <div class="srow rv"><span class="n" data-count="46">0</span><span class="l">Residences at Sunrock, our flagship in Limassol</span></div>
@@ -585,7 +629,7 @@ body.modal-open .modal .sheet{transform:none}
       <p class="txt rv">We select sites with precision and develop with patience. Each project is positioned for enduring value in its market.</p>
     </div>
     <div class="res-grid">
-      <a href="#sunrock" class="rcard rv"><img src="img/sr-corner.webp" alt="Sunrock Residences" loading="lazy"><div class="t"><small>Flagship · Under construction</small><b>Sunrock Residences</b><span class="sub">Germasogeia, Limassol · 46 residences</span></div><span class="circ plus">+</span></a>
+      <a href="#sunrock" class="rcard rv"><img src="img/sr-corner-1400.webp" srcset="img/sr-corner-800.webp 800w, img/sr-corner-1400.webp 1400w, img/sr-corner.webp 2000w" sizes="(max-width:720px) 100vw, 50vw" alt="Sunrock Residences" loading="lazy"><div class="t"><small>Flagship · Under construction</small><b>Sunrock Residences</b><span class="sub">Germasogeia, Limassol · 46 residences</span></div><span class="circ plus">+</span></a>
       <div class="rcard rv"><img src="img/coastal.webp" alt="Cyprus coastline" loading="lazy"><div class="t"><small>Coming soon</small><b>Coastal Development</b><span class="sub">Cyprus coastline · details withheld</span></div></div>
       <div class="rwide rv">
         <div><span class="tag">In planning</span><h3>Private Residential Concept</h3><p>A confidential project in the Limassol hills. Details are shared during a private introduction.</p></div>
@@ -605,7 +649,7 @@ body.modal-open .modal .sheet{transform:none}
 <!-- SUNROCK -->
 <section class="overview" id="sunrock">
   <div class="ov-card" id="ovCard">
-    <img src="img/sr-facade.webp" alt="Sunrock Residences, terraced facade above the pool" id="ovImg" style="object-position:50% 55%">
+    <img src="img/sr-facade-1400.webp" srcset="img/sr-facade-800.webp 800w, img/sr-facade-1400.webp 1400w, img/sr-facade.webp 2000w" sizes="100vw" alt="Sunrock Residences, terraced facade above the pool" id="ovImg" style="object-position:50% 55%">
     <div class="ov-in">
       <div>
         <div class="eyebrow">Flagship project</div>
@@ -633,14 +677,14 @@ body.modal-open .modal .sheet{transform:none}
   </div>
   <div class="gal" id="gal">
     <div class="gal-prog" id="galProg"></div>
-    <div class="slide on" data-cap="Living room with a sea view"><img src="img/sr-living-sea.webp" alt="Living room with a sea view" loading="lazy"></div>
-    <div class="slide" data-cap="Living room with a fireplace"><img src="img/sr-living.webp" alt="Living room with a fireplace" loading="lazy"></div>
-    <div class="slide" data-cap="Living room opening onto the terrace"><img src="img/sr-living-terrace.webp" alt="Living room opening onto the terrace" loading="lazy"></div>
-    <div class="slide" data-cap="Bedroom"><img src="img/sr-bedroom.webp" alt="Bedroom" loading="lazy"></div>
-    <div class="slide" data-cap="Terrace in the evening"><img src="img/sr-terrace-evening.webp" alt="Terrace in the evening" loading="lazy"></div>
-    <div class="slide" data-cap="Outdoor dining on the terrace"><img src="img/sr-dining.webp" alt="Outdoor dining on the terrace" loading="lazy"></div>
-    <div class="slide" data-cap="Swimming pool"><img src="img/sr-pool.webp" alt="Swimming pool" loading="lazy"></div>
-    <div class="slide plan" data-cap="Floor plan · Type 02 with roof garden"><img src="img/floorplan.png" alt="Floor plan, type 02 with roof garden" loading="lazy"></div>
+    <div class="slide on" data-cap="Living room with a sea view"><img src="img/sr-living-sea-1400.webp" srcset="img/sr-living-sea-800.webp 800w, img/sr-living-sea-1400.webp 1400w, img/sr-living-sea.webp 2000w" sizes="100vw" alt="Living room with a sea view" loading="lazy"></div>
+    <div class="slide" data-cap="Living room with a fireplace"><img src="img/sr-living-1400.webp" srcset="img/sr-living-800.webp 800w, img/sr-living-1400.webp 1400w, img/sr-living.webp 2000w" sizes="100vw" alt="Living room with a fireplace" loading="lazy"></div>
+    <div class="slide" data-cap="Living room opening onto the terrace"><img src="img/sr-living-terrace-1400.webp" srcset="img/sr-living-terrace-800.webp 800w, img/sr-living-terrace-1400.webp 1400w, img/sr-living-terrace.webp 2000w" sizes="100vw" alt="Living room opening onto the terrace" loading="lazy"></div>
+    <div class="slide" data-cap="Bedroom"><img src="img/sr-bedroom-1400.webp" srcset="img/sr-bedroom-800.webp 800w, img/sr-bedroom-1400.webp 1400w, img/sr-bedroom.webp 2000w" sizes="100vw" alt="Bedroom" loading="lazy"></div>
+    <div class="slide" data-cap="Terrace in the evening"><img src="img/sr-terrace-evening-1400.webp" srcset="img/sr-terrace-evening-800.webp 800w, img/sr-terrace-evening-1400.webp 1400w, img/sr-terrace-evening.webp 2000w" sizes="100vw" alt="Terrace in the evening" loading="lazy"></div>
+    <div class="slide" data-cap="Outdoor dining on the terrace"><img src="img/sr-dining-1400.webp" srcset="img/sr-dining-800.webp 800w, img/sr-dining-1400.webp 1400w, img/sr-dining.webp 2000w" sizes="100vw" alt="Outdoor dining on the terrace" loading="lazy"></div>
+    <div class="slide" data-cap="Swimming pool"><img src="img/sr-pool-1400.webp" srcset="img/sr-pool-800.webp 800w, img/sr-pool-1400.webp 1400w, img/sr-pool.webp 2000w" sizes="100vw" alt="Swimming pool" loading="lazy"></div>
+    <div class="slide plan" data-cap="Floor plan · Type 02 with roof garden"><img src="img/floorplan.webp" alt="Floor plan, type 02 with roof garden" loading="lazy"></div>
     <div class="gal-ui">
       <div class="gal-cap"><button id="gPrev" aria-label="Previous">←</button><span id="gCap">01 · Living room with a sea view</span><button id="gNext" aria-label="Next">→</button></div>
       <div class="thumbs" id="thumbs"></div>
@@ -654,19 +698,19 @@ body.modal-open .modal .sheet{transform:none}
     <div class="eyebrow rv">Standards</div>
     <h2 class="h1 split" data-split style="margin-top:16px">Product excellence, from the inside out</h2>
     <div class="scatter" id="scatter">
-      <div class="sc" data-s="-.12" style="left:1%;top:4%;width:19%;height:24%"><img src="img/sr-entrance.webp" alt="" loading="lazy"><div class="lab"><span class="circ">01</span>Architecture with restraint</div></div>
+      <div class="sc" data-s="-.12" style="left:1%;top:4%;width:19%;height:24%"><img src="img/sr-entrance.webp" srcset="img/sr-entrance-800.webp 800w, img/sr-entrance.webp 1400w" sizes="(max-width:720px) 50vw, (max-width:1024px) 33vw, 25vw" alt="" loading="lazy"><div class="lab"><span class="circ">01</span>Architecture with restraint</div></div>
       <div class="sc ill" data-s=".1" style="left:24%;top:12%;width:18%;height:22%">
         <svg class="ink" viewBox="0 0 200 140"><path d="M30 124 H170"/><path d="M50 124 V40 H150 V124 M50 68 H150 M50 96 H150 M83 40 V124 M117 40 V124"/><path d="M40 40 L100 16 L160 40"/><rect class="wash" x="52" y="42" width="96" height="80" fill="var(--sand)" opacity=".35" style="filter:url(#paint)"/></svg>
         <div class="lab"><span class="circ">02</span>Engineering for longevity</div>
       </div>
-      <div class="sc" data-s="-.2" style="left:48%;top:2%;width:20%;height:24%"><img src="img/sr-dining.webp" alt="" loading="lazy"><div class="lab"><span class="circ">03</span>Italian fixtures, natural stone, engineered wood</div></div>
+      <div class="sc" data-s="-.2" style="left:48%;top:2%;width:20%;height:24%"><img src="img/sr-dining-1400.webp" srcset="img/sr-dining-800.webp 800w, img/sr-dining-1400.webp 1400w, img/sr-dining.webp 2000w" sizes="(max-width:720px) 50vw, (max-width:1024px) 33vw, 25vw" alt="" loading="lazy"><div class="lab"><span class="circ">03</span>Italian fixtures, natural stone, engineered wood</div></div>
       <div class="mark" data-s=".22" style="left:74%;top:6%">Blue Reef</div>
-      <div class="sc" data-s="-.06" style="left:74%;top:20%;width:22%;height:24%"><img src="img/sr-pool.webp" alt="" loading="lazy"><div class="lab"><span class="circ">04</span>Amenities shaped for daily life</div></div>
+      <div class="sc" data-s="-.06" style="left:74%;top:20%;width:22%;height:24%"><img src="img/sr-pool-1400.webp" srcset="img/sr-pool-800.webp 800w, img/sr-pool-1400.webp 1400w, img/sr-pool.webp 2000w" sizes="(max-width:720px) 50vw, (max-width:1024px) 33vw, 25vw" alt="" loading="lazy"><div class="lab"><span class="circ">04</span>Amenities shaped for daily life</div></div>
       <div class="sc ill wide" data-s=".16" style="left:6%;top:44%;width:28%;height:20%">
         <svg class="ink" viewBox="0 0 260 120"><path d="M20 104 H240"/><path d="M60 104 V56 L96 34 L132 56 V104 M84 104 V78 H108 V104"/><path d="M160 104 V70 M150 70 H170 M146 58 C146 46 174 46 174 58 Z"/><path d="M196 104 C200 80 214 70 226 66" /><ellipse class="wash" cx="216" cy="60" rx="22" ry="16" fill="var(--olive)" opacity=".55" style="filter:url(#paint)"/></svg>
         <div class="lab"><span class="circ">05</span>Property management and care after delivery</div>
       </div>
-      <div class="sc" data-s=".2" style="left:40%;top:40%;width:22%;height:28%"><img src="img/sr-terrace-day.webp" alt="" loading="lazy"><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10l9-6 9 6v10H3z"/></svg></span>Interiors that improve with use</div></div>
+      <div class="sc" data-s=".2" style="left:40%;top:40%;width:22%;height:28%"><img src="img/sr-terrace-day-1400.webp" srcset="img/sr-terrace-day-800.webp 800w, img/sr-terrace-day-1400.webp 1400w, img/sr-terrace-day.webp 2000w" sizes="(max-width:720px) 50vw, (max-width:1024px) 33vw, 25vw" alt="" loading="lazy"><div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10l9-6 9 6v10H3z"/></svg></span>Interiors that improve with use</div></div>
       <div class="sc ill" data-s="-.1" style="left:68%;top:52%;width:17%;height:20%">
         <svg class="ink" viewBox="0 0 200 140"><path d="M30 120 H170"/><path d="M100 120 V30"/><path d="M100 30 L60 120 M100 30 L140 120"/><circle cx="100" cy="30" r="6"/><path d="M70 92 A40 40 0 0 0 130 92" class="thin"/></svg>
         <div class="lab"><span class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>Planned for decades, not seasons</div>
@@ -751,7 +795,7 @@ body.modal-open .modal .sheet{transform:none}
         <circle class="ring" r="44"/>
         <clipPath id="pinClip"><circle r="40"/></clipPath>
         <circle r="44" fill="var(--cream)"/>
-        <image href="img/sr-corner.webp" x="-56" y="-56" width="112" height="112" clip-path="url(#pinClip)" preserveAspectRatio="xMidYMid slice"/>
+        <image href="img/sr-corner-400.webp" x="-56" y="-56" width="112" height="112" clip-path="url(#pinClip)" preserveAspectRatio="xMidYMid slice"/>
       </g>
       <text x="488" y="306" class="lbl-b">Sunrock Residences</text>
       <g class="lart" transform="translate(740 480)">
@@ -795,9 +839,9 @@ body.modal-open .modal .sheet{transform:none}
       </div>
       <div class="promo" id="promo">
         <span class="promo-tag">Private introduction</span>
-        <div class="ps on"><img src="img/night.webp" alt="" loading="lazy"><div class="pt"><b>Begin with a private conversation</b><span>Speak with Blue Reef about current and upcoming developments in Cyprus.</span></div></div>
-        <div class="ps"><img src="img/sr-panorama.webp" alt="" loading="lazy"><div class="pt"><b>Visit Sunrock</b><span>See the hillside, the views and the progress on site.</span></div></div>
-        <div class="ps"><img src="img/sr-living.webp" alt="" loading="lazy"><div class="pt"><b>Touch the materials</b><span>Natural stone, engineered wood and Italian fixtures.</span></div></div>
+        <div class="ps on"><img src="img/night-1400.webp" srcset="img/night-800.webp 800w, img/night-1400.webp 1400w, img/night.webp 2000w" sizes="(max-width:720px) 100vw, 50vw" alt="" loading="lazy"><div class="pt"><b>Begin with a private conversation</b><span>Speak with Blue Reef about current and upcoming developments in Cyprus.</span></div></div>
+        <div class="ps"><img src="img/sr-panorama-1400.webp" srcset="img/sr-panorama-800.webp 800w, img/sr-panorama-1400.webp 1400w, img/sr-panorama.webp 2000w" sizes="(max-width:720px) 100vw, 50vw" alt="" loading="lazy"><div class="pt"><b>Visit Sunrock</b><span>See the hillside, the views and the progress on site.</span></div></div>
+        <div class="ps"><img src="img/sr-living-1400.webp" srcset="img/sr-living-800.webp 800w, img/sr-living-1400.webp 1400w, img/sr-living.webp 2000w" sizes="(max-width:720px) 100vw, 50vw" alt="" loading="lazy"><div class="pt"><b>Touch the materials</b><span>Natural stone, engineered wood and Italian fixtures.</span></div></div>
         <div class="bars"><i class="on"></i><i></i><i></i></div>
       </div>
     </div>
@@ -948,11 +992,14 @@ var scene=document.getElementById('scene');
 })();
 
 /* ---------- UI ---------- */
-document.getElementById('burger').addEventListener('click',function(){body.classList.toggle('menu-open')});
+document.getElementById('burger').addEventListener('click',function(){var o=body.classList.toggle('menu-open');this.setAttribute('aria-expanded',o?'true':'false')});
 document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('menu-open')})});
 var cookie=document.getElementById('cookie');
-try{if(localStorage.getItem('br_cookie')==='1')cookie.classList.add('gone')}catch(e){}
-document.getElementById('cookieOk').addEventListener('click',function(){cookie.classList.add('gone');try{localStorage.setItem('br_cookie','1')}catch(e){}});
+/* consent: localStorage br_consent = 'granted' | 'denied'; analytics must load only after 'granted' (window.brConsent / event 'br:consent') */
+window.brConsent=null;try{var c=localStorage.getItem('br_consent');if(!c&&localStorage.getItem('br_cookie')==='1')c='granted';if(c){window.brConsent=c;cookie.classList.add('gone')}}catch(e){}
+function setConsent(v){window.brConsent=v;cookie.classList.add('gone');try{localStorage.setItem('br_consent',v)}catch(e){}try{document.dispatchEvent(new CustomEvent('br:consent',{detail:v}))}catch(e){}}
+document.getElementById('cookieOk').addEventListener('click',function(){setConsent('granted')});
+document.getElementById('cookieNo').addEventListener('click',function(){setConsent('denied')});
 document.querySelectorAll('[data-modal]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();body.classList.add('modal-open')})});
 document.querySelectorAll('[data-close]').forEach(function(a){a.addEventListener('click',function(){body.classList.remove('modal-open')})});
 addEventListener('keydown',function(e){if(e.key==='Escape'){body.classList.remove('modal-open');body.classList.remove('menu-open')}});
@@ -962,7 +1009,7 @@ tabs('audTabs','.aud');tabs('ownTabs','.own-tab');
 document.querySelectorAll('.hot button').forEach(function(b){b.addEventListener('click',function(){var h=b.parentNode,o=h.classList.contains('open');document.querySelectorAll('.hot').forEach(function(x){x.classList.remove('open')});if(!o)h.classList.add('open')})});
 
 var slides=[].slice.call(document.querySelectorAll('.gal .slide')),thumbs=document.getElementById('thumbs'),cap=document.getElementById('gCap'),cur=0,timer;
-slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label',s.dataset.cap);b.innerHTML='<img src="'+s.querySelector('img').getAttribute('src')+'" alt="" loading="lazy">';b.onclick=function(){go(i)};thumbs.appendChild(b)});
+slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label',s.dataset.cap);var im=s.querySelector('img'),ss=im.getAttribute('srcset');b.innerHTML='<img src="'+(ss?ss.split(' ')[0]:im.getAttribute('src'))+'" alt="" loading="lazy">';b.onclick=function(){go(i)};thumbs.appendChild(b)});
 var tb=thumbs.children;tb[0].classList.add('on');
 function go(i){cur=(i+slides.length)%slides.length;slides.forEach(function(s,k){s.classList.toggle('on',k===cur);tb[k].classList.toggle('on',k===cur)});cap.textContent=('0'+(cur+1)).slice(-2)+' · '+slides[cur].dataset.cap;restart()}
 var prog=document.getElementById('galProg');
